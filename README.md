@@ -9,7 +9,7 @@ Focused server-side examples for building high-quality Grok Imagine image genera
 
 Grok Imagine Image Quality is useful for visual quality tests, photorealistic concepts, marketing drafts, and image workflows where stronger detail and text rendering matter.
 
-[Model Page](https://poyo.ai/models/grok-imagine-image-quality) | [Docs](https://docs.poyo.ai/api-manual/image-series/grok-imagine-image-quality) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/grok-imagine-image-quality) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/image-series/grok-imagine-image-quality) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
